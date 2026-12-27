@@ -58,7 +58,7 @@
 - 当前最新版本：**V7.5.18**（2026-12-27），见 [Releases](https://github.com/WINKSTY-code/virtual-lab/releases/latest) 与 [CHANGELOG.md](CHANGELOG.md)。
 - 版本号规则：`V<主>.<次>.<修订>`，Git 标签为 `v<主>.<次>.<修订>`（如 `v7.5.18`）。
 - 每个 Release 附带对应的离线单文件 `virtual-lab-vX.Y.Z.html`，与仓库根目录 `index.html` 为同一文件。
-- 推送到 `main` 后，GitHub Actions 自动把根目录部署到 GitHub Pages（`.github/workflows/pages.yml`）；发新版本时手动运行 `Create Release` 工作流（`.github/workflows/release.yml`）。
+- 仓库根目录即 GitHub Pages 发布目录：`index.html` 更新后，GitHub Pages 会自动重新构建并发布在线版。
 
 ## 目录结构
 
@@ -67,12 +67,9 @@
 ├── index.html                  # 虚拟实验室 V7.5.18 · 离线单文件（GitHub Pages 入口）
 ├── CHANGELOG.md                # 更新日志
 ├── LICENSE                     # CC BY-NC-SA 4.0
-├── docs/
-│   ├── screenshots/            # README 截图
-│   └── releases/               # 各版本 Release 说明
-└── .github/workflows/
-    ├── pages.yml               # 推送 main → 自动部署 GitHub Pages
-    └── release.yml             # 手动触发 → 创建标签与 Release
+└── docs/
+    ├── screenshots/            # README 截图
+    └── releases/               # 各版本 Release 说明
 ```
 
 ## 更新日志
